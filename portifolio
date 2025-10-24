@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>João Silva</h1>
+        <p>Desenvolvedor Front-End | Criador de experiências digitais</p>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="secao">
+        <img src="imagens/foto-perfil.jpg" alt="Foto de João Silva" class="perfil">
+        <div>
+            <h2>Sobre Mim</h2>
+            <p>Olá! Sou um desenvolvedor front-end apaixonado por tecnologia, design e inovação. 
+               Trabalho com HTML, CSS, JavaScript e frameworks modernos para criar sites responsivos e dinâmicos.</p>
+        </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section id="projetos" class="secao">
+        <h2>Projetos</h2>
+        <div class="projetos-container">
+            <div class="projeto">
+                <img src="imagens/projeto1.jpg" alt="Projeto 1">
+                <h3>Landing Page Moderna</h3>
+                <p>Uma landing page responsiva feita com HTML, CSS e JavaScript.</p>
+                <a href="#" target="_blank">Ver Projeto</a>
+            </div>
+            <div class="projeto">
+                <img src="imagens/projeto1.jpg" alt="Projeto 2">
+                <h3>App de Tarefas</h3>
+                <p>Aplicativo web simples para gerenciar tarefas diárias.</p>
+                <a href="#" target="_blank">Ver Projeto</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="secao">
+        <h2>Contato</h2>
+        <p>Quer conversar? Me envie uma mensagem!</p>
+        <ul>
+            <li>Email: <a href="mailto:joaosilva@email.com">joaosilva@email.com</a></li>
+            <li>LinkedIn: <a href="https://linkedin.com/in/joaosilva" target="_blank">linkedin.com/in/joaosilva</a></li>
+            <li>GitHub: <a href="https://github.com/joaosilva" target="_blank">github.com/joaosilva</a></li>
+        </ul>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2025 João Silva. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html
